@@ -1,3 +1,6 @@
+Some files like the reprots and the data were removed from the repo, only the working has been added
+
+
 /reports
 This folder contains the time-stamped evaluation runs, so you can see the progression of the improvement of the pipeline over time
 The trendlogs are in .csv or .json format
