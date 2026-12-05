@@ -1,0 +1,22 @@
+app:
+  id: "rag-automation-framework"
+  environment: "development"
+
+ingestion: 
+  chunk_size : 512
+  chunk_overlap : 50
+
+retrieval:
+  similarity_top_k_vector : 50
+  similarity_top_k_bm25 : 50
+  similarity_top_k_hybrid : 60
+  mode : "reciprocal_rerank"
+# this is the mathematical algorithm used to rank the chunks obtained
+
+llm:
+  model_name : "gemini-2.5-flash"
+  temperature : 0.1
+
+# model used to convert the text chunks to vectors
+embedding:
+  model_name: "BAAI/bge-large-en-v1.5"

@@ -1,0 +1,10 @@
+.env
+data/
+storage/
+reports/
+data/
+eval_data/
+storage/
+.venv/
+cache/
+notebooks/

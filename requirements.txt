@@ -1,0 +1,37 @@
+# LlamaIndex Core
+llama-index==0.14.23
+llama-index-core==0.14.23
+llama-index-readers-file ## this is for parsers, without this it will lead to random parsing of the file
+# LLM Providers
+llama-index-llms-google-genai
+
+# Embeddings
+llama-index-embeddings-huggingface
+
+# Retrieval
+llama-index-retrievers-bm25
+
+# Dataset handling
+datasets
+
+google-genai
+# Configuration
+pypdf
+PyYAML
+python-dotenv
+
+# Async support
+nest-asyncio
+
+# Reports
+pandas
+
+# Ragas dependency compatibility
+# LangChain dependency compatibility
+langchain
+langchain-community
+langchain-core==0.2.38
+langchain-google-genai
+langchain-openai # internal import for the embeddings in the eval code
+langsmith
+ragas
